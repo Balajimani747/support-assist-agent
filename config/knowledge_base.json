@@ -1,0 +1,137 @@
+[
+  {
+    "id": "POL-001",
+    "title": "Late Payment Policy",
+    "text": "If a bill is not paid by the due date, a late fee of 2% of the outstanding balance is applied. After a 10 day grace period, a reminder notice is sent by email and SMS. Customers facing hardship can request a late fee waiver once every 12 months."
+  },
+  {
+    "id": "POL-002",
+    "title": "Disconnection Policy",
+    "text": "Service may be disconnected if a bill remains unpaid for 45 days after the due date. A 7 day disconnection warning is always sent first. Reconnection is typically completed within 24 hours of payment plus a reconnection fee of $25."
+  },
+  {
+    "id": "POL-003",
+    "title": "Payment Plans and Hardship Assistance",
+    "text": "Customers who cannot pay in full can set up an installment payment plan of up to 6 months with no interest. Low-income households may qualify for the Energy Assist programme, which reduces monthly bills by up to 20%. Apply through the customer portal or by calling support."
+  },
+  {
+    "id": "FAQ-004",
+    "title": "Billing Cycle and Payment Methods",
+    "text": "Bills are issued monthly and are due 21 days after the issue date. Accepted payment methods are credit or debit card, bank transfer, direct debit, and cash at authorised retail partners. Enabling auto-pay gives a $2 monthly discount."
+  },
+  {
+    "id": "FAQ-005",
+    "title": "Outage Reporting",
+    "text": "To report a power outage, call the 24/7 outage hotline or use the mobile app. Crews are dispatched within 2 hours for most outages. Customers on life-support equipment are given priority restoration and should register on the Priority Services Register."
+  },
+  {
+    "id": "FAQ-006",
+    "title": "Meter Reading and Disputed Bills",
+    "text": "If you believe a bill is incorrect, you can submit a meter reading online or request a technician check. A billing dispute pauses collection activity for up to 30 days while the review is completed. Smart meter customers are billed on actual usage only."
+  },
+  {
+    "id": "POL-007",
+    "title": "Moving House and Account Transfer",
+    "text": "Customers moving home must give 5 business days notice to transfer or close their account. A final meter reading is taken on the move-out date, and any credit balance is refunded within 14 days."
+  },
+  {
+    "id": "POL-008",
+    "title": "Refunds and Credits",
+    "text": "Overpayments appear as account credit and are automatically applied to the next bill. Customers may request a cash refund of credit balances above $50, processed within 10 business days."
+  },
+  {
+    "id": "FAQ-009",
+    "title": "Energy Assist Eligibility and Application",
+    "text": "Energy Assist is open to households that receive a qualifying benefit or have an annual household income below 60% of the regional median. To apply, submit proof of income or a benefit letter and photo ID through the customer portal. Applications are reviewed within 10 business days, and approved customers must reapply every 12 months."
+  },
+  {
+    "id": "POL-010",
+    "title": "Estimated Bills",
+    "text": "If we cannot read your meter, your bill is estimated from your previous usage. Submitting a meter reading online replaces the estimate with an actual bill. Any difference is credited or charged on your next bill, so estimated bills never cause a permanent overcharge."
+  },
+  {
+    "id": "FAQ-011",
+    "title": "Smart Meter Installation",
+    "text": "Smart meter installation is free and takes one to two hours. Your supply is interrupted for up to 30 minutes during the visit. If the meter is inside your home an adult aged 18 or over must be present. You can book or rearrange an appointment in the customer portal with a two hour arrival window."
+  },
+  {
+    "id": "POL-012",
+    "title": "Tariff Plans and Price Changes",
+    "text": "We offer a standard variable tariff and fixed plans of 12 or 24 months. Any price change is notified at least 30 days in advance by email or post. Leaving a fixed plan early carries an exit fee of $30 per fuel, which is waived during the final 30 days of the plan."
+  },
+  {
+    "id": "FAQ-013",
+    "title": "Green Energy Tariff",
+    "text": "The Green tariff matches 100% of your electricity usage with renewable energy certificates for a premium of $4 per month. Switching is free and takes effect from your next billing cycle. You can switch back at any time without a fee."
+  },
+  {
+    "id": "POL-014",
+    "title": "Solar Panels and Export Payments",
+    "text": "Customers with solar panels receive an export payment for each kWh sent to the grid. A smart export meter and a certified installer are required. Export payments are credited to your account every quarter and can be applied to your bill or paid out as a refund."
+  },
+  {
+    "id": "POL-015",
+    "title": "Security Deposits",
+    "text": "New customers without an established payment history may be asked for a security deposit of up to twice their average monthly bill. The deposit is refunded automatically as account credit after 12 months of on-time payments."
+  },
+  {
+    "id": "POL-016",
+    "title": "Complaints Procedure",
+    "text": "Complaints are acknowledged within 2 business days and we aim to resolve them within 15 business days. If you are not satisfied, you can ask for a senior team review. If the matter is still unresolved after 8 weeks, or if we reach deadlock, you may refer it to the independent energy ombudsman free of charge."
+  },
+  {
+    "id": "FAQ-017",
+    "title": "Contact Channels and Opening Hours",
+    "text": "Phone support is open from 8am to 8pm Monday to Saturday. The outage and emergency hotline operates 24 hours a day, every day. Live chat is available in the app and customer portal, and emails are answered within one business day."
+  },
+  {
+    "id": "POL-018",
+    "title": "Account Holder Changes and Authorised Persons",
+    "text": "Only the account holder can make changes to an account. To allow another person to act on your behalf, add them as an authorised person through the customer portal with a copy of their photo ID. Power of attorney is accepted with the supporting documents."
+  },
+  {
+    "id": "POL-019",
+    "title": "Gas Safety and Emergencies",
+    "text": "If you smell gas, leave the property immediately, do not use light switches, phones or flames inside, and call the emergency services from a safe distance. Then contact our emergency hotline. Customers aged 65 or over, or with a disability, are eligible for a free annual gas safety check."
+  },
+  {
+    "id": "FAQ-020",
+    "title": "Priority Services Register",
+    "text": "The Priority Services Register is free. It is open to customers aged 65 or over, those with a medical dependency on energy, a disability, or young children. Registered customers receive advance notice of planned outages and priority restoration. Register through the customer portal or by phone."
+  },
+  {
+    "id": "FAQ-021",
+    "title": "Online Account and Paperless Billing",
+    "text": "Register for the customer portal with your account number and postcode. Choosing paperless billing gives a $1 monthly credit and your bill is available online from the day it is issued. You can switch back to paper bills at any time."
+  },
+  {
+    "id": "POL-022",
+    "title": "Data Privacy",
+    "text": "We use your personal data only to provide and bill your service, and handle it under our privacy policy. You can request a copy of your data or ask for it to be deleted through the customer portal, and we respond within 30 days."
+  },
+  {
+    "id": "FAQ-023",
+    "title": "Scam Awareness",
+    "text": "We never ask for payment by gift cards, cryptocurrency or an urgent bank transfer, and we never ask for your full card number, password or one-time code in chat, by email or by phone. If you receive a suspicious message, do not respond, and report it to our fraud team through the customer portal."
+  },
+  {
+    "id": "FAQ-024",
+    "title": "Direct Debit Changes and Failed Payments",
+    "text": "You can change your direct debit date or amount in the customer portal at least 5 business days before the next collection. A failed collection is retried after 3 business days. Two consecutive failures cancel the direct debit and a fee may apply."
+  },
+  {
+    "id": "POL-025",
+    "title": "Vacant Property",
+    "text": "If your property will be empty for more than 30 days, please tell us. Your supply remains connected and the standing charge continues to apply, but you can submit a meter reading before and after you leave to keep your bills accurate."
+  },
+  {
+    "id": "FAQ-026",
+    "title": "Understanding Your Bill",
+    "text": "Your bill shows a daily standing charge, the unit rate per kWh multiplied by your usage, applicable taxes, any previous balance and credits. The meter readings used and whether they are actual or estimated are printed on page one."
+  },
+  {
+    "id": "POL-027",
+    "title": "Fair Collections and Vulnerable Customers",
+    "text": "We do not disconnect customers who depend on energy for medical reasons, during extreme weather alerts, or while an agreed payment plan is being followed. We contact customers about overdue balances at most three times a month, and we always offer a payment plan before taking further action."
+  }
+]

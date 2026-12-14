@@ -1,0 +1,42 @@
+# mise installs the right Python and uv; uv manages the virtual environment (.venv).
+# Usage:  mise install   then   mise run setup   then   mise run ui   (or: mise run api)
+
+[tools]
+python = "3.11"
+uv = "latest"
+
+[tasks.setup]
+description = "Create .venv and install all dependencies from uv.lock"
+run = "uv sync"
+
+[tasks.ui]
+description = "Start the Streamlit demo on http://localhost:8501"
+run = "uv run streamlit run app.py"
+
+[tasks.api]
+description = "Start the FastAPI service on http://localhost:8080 (docs at /docs)"
+run = "uv run uvicorn support_assist.api.main:create_app --factory --reload --port 8080"
+
+[tasks.ingest]
+description = "Load documents into ChromaDB (default: config/knowledge_base.json). Example: mise run ingest ./docs"
+run = "uv run support-assist ingest"
+
+[tasks.chroma]
+description = "Start a local ChromaDB server on port 8000 (use with CHROMA_MODE=http)"
+run = "uv run chroma run --path ./chroma_data --port 8000"
+
+[tasks.test]
+description = "Run the test suite (offline)"
+run = "uv run pytest"
+
+[tasks.lint]
+description = "Check code style"
+run = "uv run ruff check ."
+
+[tasks.fmt]
+description = "Auto-format code"
+run = "uv run ruff format ."
+
+[tasks.live-check]
+description = "End-to-end test against the real Groq model (needs GROQ_API_KEY)"
+run = "uv run support-assist live-check"
